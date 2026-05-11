@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / editor (워크스페이스 공유 항목은 제외)
+.idea/
+*.swp
+
+# Claude Code 자동 메모리
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 환경 변수 / 시크릿
+.env
+.env.local
